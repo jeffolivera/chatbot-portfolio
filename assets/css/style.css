@@ -1,0 +1,13 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Efeito hover geral */
+.card:hover {
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale-1.0" />
+  <title>Contato | Jeferson Oliveira</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#10B981',
+            dark: '#1E293B',
+            mid: '#475569',
+            light: '#E2E8F0',
+            whiteish: '#F8FAFC'
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-dark text-whiteish font-sans">
+
+  <header class="bg-dark bg-opacity-90 border-b border-mid sticky top-0 z-50 backdrop-blur-lg">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-4">
+      <h1 class="text-2xl font-bold text-primary">Jeferson Oliveira</h1>
+      <ul class="flex space-x-6 text-sm">
+        <li><a href="index.html" class="hover:text-primary transition">Início</a></li>
+        <li><a href="portfolio.html" class="hover:text-primary transition">Portfólio</a></li>
+        <li><a href="about.html" class="hover:text-primary transition">Sobre</a></li>
+        <li><a href="contact.html" class="hover:text-primary transition text-primary font-semibold">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="py-24 bg-mid text-whiteish text-center">
+    <div class="container mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-6 text-primary">Entre em Contato</h3>
+      <p class="text-light mb-12 max-w-lg mx-auto">
+        Interessado em conversar sobre chatbots, automações ou projetos digitais? 
+        Me encontre nestes canais:
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-8 md:gap-12">
+
+        <a href="https://wa.me/5551998751930" target="_blank" rel="noopener noreferrer" 
+           class="text-light hover:text-primary transition transform hover:scale-110">
+          <i class="fa-brands fa-whatsapp fa-3x"></i>
+          <span class="block text-sm mt-2">WhatsApp</span>
+        </a>
+
+        <a href="mailto:jeffolivera01@gmail.com" 
+           class="text-light hover:text-primary transition transform hover:scale-110">
+          <i class="fa-solid fa-envelope fa-3x"></i>
+          <span class="block text-sm mt-2">E-mail</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/jeferson-oliveira-dev/" target="_blank" rel="noopener noreferrer" 
+           class="text-light hover:text-primary transition transform hover:scale-110">
+          <i class="fa-brands fa-linkedin fa-3x"></i>
+          <span class="block text-sm mt-2">LinkedIn</span>
+        </a>
+
+        <a href="https://github.com/jeffolivera" target="_blank" rel="noopener noreferrer" 
+           class="text-light hover:text-primary transition transform hover:scale-110">
+          <i class="fa-brands fa-github fa-3x"></i>
+          <span class="block text-sm mt-2">GitHub</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light text-center py-6 text-sm border-t border-mid">
+    © 2025 Jeferson Oliveira — Desenvolvedor de Chatbots
+  </footer>
+
+</body>
+</html>

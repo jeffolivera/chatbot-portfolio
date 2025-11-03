@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Jeferson Oliveira</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#10B981', // Verde Unimed
+            dark: '#1E293B',
+            mid: '#475569',
+            light: '#E2E8F0',
+            whiteish: '#F8FAFC'
+          },
+        },
+      },
+    };
+  </script>
+  
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+</head>
+<body class="bg-dark text-whiteish font-sans">
+
+  <header class="bg-dark bg-opacity-90 border-b border-mid sticky top-0 z-50 backdrop-blur-lg">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-4">
+      <h1 class="text-2xl font-bold text-primary">Jeferson Oliveira</h1>
+      <ul class="flex space-x-6 text-sm">
+        <li><a href="index.html" class="hover:text-primary transition">Início</a></li>
+        <li><a href="portfolio.html" class="hover:text-primary transition text-primary font-semibold">Portfólio</a></li>
+        <li><a href="about.html" class="hover:text-primary transition">Sobre</a></li>
+        <li><a href="contact.html" class="hover:text-primary transition">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="py-24 bg-light text-dark">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-center mb-12 text-primary">Portfólio de Chatbots - Unimed Porto Alegre</h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition
+                    flex flex-col justify-between h-full">
+            
+            <div>
+                <h4 class="text-xl font-semibold text-dark mb-2">Bot Unimed Porto Alegre</h4>
+                <p class="text-mid mb-4">
+                    Bot que funciona com autenticação para obter informações de 2ª via de boleto, status de utilização e extrato de utilização.
+                </p>
+                <img src="/chatbot-portfolio/assets/images/botUnimedPoa.gif" alt="Demonstração Bot Unimed" class="rounded-lg mb-4 w-full h-auto object-cover">
+                <span class="text-sm text-mid block mb-2">Tecnologias: Blip, APIs Unimed, Autenticação</span>
+            </div>
+        
+            <div>
+                <a href="https://wa.me/555133165156" 
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center bg-light p-3 rounded-lg mb-4 
+                          hover:bg-gray-200 transition cursor-pointer">
+                    <i class="fa-brands fa-whatsapp fa-3x text-green-500"></i>
+                    <div class="ml-3">
+                        <span class="block text-xs text-mid">Acessar no WhatsApp</span>
+                        <span class="block text-md font-semibold text-dark">(51) 3316-5156</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition">
+          <div>
+                <h4 class="text-xl font-semibold text-dark mb-2">Bot Unimed Viver Bem</h4>
+                <p class="text-mid mb-4">
+                    Bot que ajuda você a cuidar da sua saúde, com informações sobre programas de bem-estar, prevenção e qualidade de vida.
+                </p>
+                <img src="/chatbot-portfolio/assets/images/botUnimedViverBem.gif" alt="Demonstração Bot Unimed" class="rounded-lg mb-4 w-full h-auto object-cover">
+                <span class="text-sm text-mid block mb-2">Tecnologias: Blip, APIs Unimed</span>
+            </div>
+        
+            <div>
+                <a href="https://wa.me/555133165157" 
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center bg-light p-3 rounded-lg mb-4 
+                          hover:bg-gray-200 transition cursor-pointer">
+                    <i class="fa-brands fa-whatsapp fa-3x text-green-500"></i>
+                    <div class="ml-3">
+                        <span class="block text-xs text-mid">Acessar no WhatsApp</span>
+                        <span class="block text-md font-semibold text-dark">(51) 3316-5157</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition">
+          <div>
+                <h4 class="text-xl font-semibold text-dark mb-2">Bot Unimed Cooperados</h4>
+                <p class="text-mid mb-4">
+                    Solução automatizada oferecendo informações, suporte e orientações sobre processos, serviços e novidades da cooperativa.
+                </p>
+                <img src="/chatbot-portfolio/assets/images/botUnimedCooperados.gif" alt="Demonstração Bot Unimed" class="rounded-lg mb-4 w-full h-auto object-cover">
+                <span class="text-sm text-mid block mb-2">Tecnologias: Blip, APIs Unimed</span>
+            </div>
+        
+            <div>
+                <a href="https://wa.me/555133165162" 
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center bg-light p-3 rounded-lg mb-4 
+                          hover:bg-gray-200 transition cursor-pointer">
+                    <i class="fa-brands fa-whatsapp fa-3x text-green-500"></i>
+                    <div class="ml-3">
+                        <span class="block text-xs text-mid">Acessar no WhatsApp</span>
+                        <span class="block text-md font-semibold text-dark">(51) 3316-5162</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition">
+          <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition
+                    flex flex-col justify-between h-full">
+            
+            <div>
+                <h4 class="text-xl font-semibold text-dark mb-2">E Muitos Outros...</h4>
+                <p class="text-mid mb-4">
+                    Além dos projetos em destaque, atuei no desenvolvimento e manutenção de diversos outros bots internos e de atendimento na Unimed.
+                </p>
+                <span class="text-sm text-mid block mb-2">Tecnologias: Blip, APIs Internas, Controle de Acesso</span>
+            </div>
+        
+            <div>
+                <a href="contact.html" class="text-primary font-semibold hover:underline">Entre em contato →</a>
+            </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light text-center py-6 text-sm border-t border-mid">
+    © 2025 Jeferson Oliveira — Desenvolvedor de Chatbots
+  </footer>
+  
+  </body>
+</html>

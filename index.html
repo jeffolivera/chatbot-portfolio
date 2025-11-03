@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio de Chatbots | Jeferson Oliveira</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#10B981',
+            dark: '#1E293B',
+            mid: '#475569',
+            light: '#E2E8F0',
+            whiteish: '#F8FAFC'
+          },
+        },
+      },
+    };
+  </script>
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+  <style> html { scroll-behavior: smooth; } </style>
+</head>
+
+<body class="bg-dark text-whiteish font-sans">
+
+  <header class="bg-dark bg-opacity-90 border-b border-mid sticky top-0 z-50 backdrop-blur-lg">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-4">
+      
+      <h1 class="text-2xl font-bold text-primary">Jeferson Oliveira</h1>
+
+      <div class="flex items-center gap-6">
+        
+        <ul class="flex space-x-6 text-sm">
+          <li><a href="index.html" class="hover:text-primary transition text-primary font-semibold">Início</a></li>
+          <li><a href="portfolio.html" class="hover:text-primary transition">Portfólio</a></li>
+          <li><a href="about.html" class="hover:text-primary transition">Sobre</a></li>
+          <li><a href="contact.html" class="hover:text-primary transition">Contato</a></li>
+        </ul>
+
+        <div class="hidden md:block w-px h-6 bg-mid"></div>
+
+        <div class="hidden md:flex items-center gap-4">
+          <div class="bg-mid px-3 py-1 rounded-full text-xs flex items-center gap-2" title="Total de visitas">
+            <i class="fa-solid fa-users text-primary"></i>
+            <span id="visitCounter" class="font-bold">0</span>
+          </div>
+          
+          <button id="highFiveBtn" class="bg-primary hover:bg-emerald-600 text-dark font-semibold 
+                                         px-2 py-1 rounded-lg transition 
+                                         flex flex-col items-center justify-center 
+                                         w-20 h-14 ">
+            <span id="highFiveText" class="text-xs font-bold">Bate aqui!</span>
+            <i id="highFiveIcon" class="fa-solid fa-hand-wave text-base mt-1"></i>
+          </button>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <section id="inicio" class="bg-dark text-whiteish py-24 md:py-32">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-12">
+      
+      <div class="md:w-3/5 text-center md:text-left">
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4 leading-tight">
+          Desenvolvedor de Chatbots e Experiências Conversacionais
+        </h2>
+        <p class="text-light text-lg mb-8 max-w-2xl">
+          Olá! Eu sou Jeferson Oliveira. Crio soluções de automação inteligentes na plataforma <strong>Blip</strong>, com foco em transformar o atendimento no setor da saúde.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start mb-6">
+          <a href="portfolio.html" class="bg-primary hover:bg-emerald-600 text-dark font-semibold px-6 py-3 rounded-full transition">
+            Ver Portfólio
+          </a>
+          <a href="contact.html" class="bg-mid hover:bg-opacity-80 text-whiteish font-semibold px-6 py-3 rounded-full transition">
+            Entrar em Contato
+          </a>
+        </div>
+        
+        </div>
+
+      <div class="md:w-2/5 flex justify-center">
+        <img src="https://avatars.githubusercontent.com/u/40640050?v=4" alt="Jeferson Oliveira" class="rounded-full w-64 h-64 md:w-80 md:h-80 object-cover border-4 border-mid shadow-lg">
+      </div>
+
+    </div>
+  </section>
+
+  <section id="portfolio" class="py-20 bg-light text-dark">
+    <div class="container mx-auto px-4">
+      <h3 class="text-3xl font-bold mb-10 text-center">Projetos em Destaque</h3>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition">
+          <h4 class="text-xl font-semibold text-dark mb-2">Bot Unimed Porto Alegre</h4>
+          <p class="text-mid mb-4">
+            Bot que funciona com autenticação para obter informações de 2ª via de boleto, status de utilização e extrato de utilização.
+          </p>
+          <a href="portfolio.html" class="text-primary font-semibold hover:underline">Ver detalhes →</a>
+        </div>
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition">
+          <h4 class="text-xl font-semibold text-dark mb-2">Bot Unimed Viver Bem</h4>
+          <p class="text-mid mb-4">
+            Bot que ajuda você a cuidar da sua saúde, com informações sobre programas de bem-estar, prevenção e qualidade de vida.
+          </p>
+          <a href="portfolio.html" class="text-primary font-semibold hover:underline">Ver detalhes →</a>
+        </div>
+        <div class="bg-whiteish rounded-xl shadow-lg p-6 hover:shadow-2xl hover:-translate-y-1 transition">
+          <h4 class="text-xl font-semibold text-dark mb-2">Bot Unimed Cooperados</h4>
+          <p class="text-mid mb-4">
+            Solução automatizada oferecendo informações, suporte e orientações sobre processos, serviços e novidades da cooperativa.
+          </p>
+          <a href="portfolio.html" class="text-primary font-semibold hover:underline">Ver detalhes →</a>
+        </div>
+      </div>
+    </div>
+      </div>
+  </section>
+
+  <section id="sobre" class="py-20 bg-dark text-whiteish">
+    <div class="container mx-auto px-4 text-center max-w-3xl">
+      <h3 class="text-3xl font-bold mb-6">Sobre Mim</h3>
+      <p class="text-light text-lg leading-relaxed">
+        Sou desenvolvedor de chatbots com foco em soluções para o setor da saúde.  
+        Tenho experiência com a plataforma Blip, criando fluxos conversacionais inteligentes...
+      </p>
+      <a href="about.html" class="mt-6 inline-block text-primary font-semibold hover:underline">Ler mais sobre mim →</a>
+    </div>
+  </section>
+
+  <section id="contato" class="py-20 bg-mid text-whiteish">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-6">Entre em Contato</h3>
+      <p class="text-light mb-6">Interessado em conversar sobre chatbots, automações ou projetos digitais?</p>
+      <a href="contact.html" class="bg-primary hover:bg-emerald-600 text-dark font-semibold px-6 py-3 rounded-full transition">
+        Ver opções de contato
+      </a>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light text-center py-6 text-sm border-t border-mid">
+    © 2025 Jeferson Oliveira — Desenvolvedor de Chatbots
+  </footer>
+
+ <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // --- Lógica do Contador de Visitas (INCREMENTA) ---
+        const visitCounterElement = document.getElementById('visitCounter');
+        let visitCount = localStorage.getItem('siteVisitCount');
+
+        if (!visitCount) {
+            visitCount = 1;
+        } else {
+            visitCount = parseInt(visitCount) + 1;
+        }
+        localStorage.setItem('siteVisitCount', visitCount);
+        visitCounterElement.textContent = visitCount;
+
+        // --- Lógica do Botão "Bate Aqui" (Vertical) ---
+        const highFiveBtn = document.getElementById('highFiveBtn');
+        const highFiveText = document.getElementById('highFiveText');
+        const highFiveIcon = document.getElementById('highFiveIcon');
+
+        highFiveBtn.addEventListener('click', () => {
+            if (highFiveBtn.disabled) return;
+
+            // 1. Desabilita e muda o visual
+            highFiveBtn.disabled = true;
+            highFiveText.textContent = 'Valeu!';
+            highFiveIcon.className = 'fa-solid fa-thumbs-up text-base mt-1'; // Muda para joinha
+            highFiveBtn.classList.remove('bg-primary', 'hover:bg-emerald-600', 'text-dark');
+            highFiveBtn.classList.add('bg-gray-500', 'text-whiteish');
+
+            // 2. Reverte após 2 segundos
+            setTimeout(() => {
+                highFiveBtn.disabled = false;
+                highFiveText.textContent = 'Bate aqui!';
+                highFiveIcon.className = 'fa-solid fa-hand-wave text-base mt-1'; // Volta para mão
+                highFiveBtn.classList.add('bg-primary', 'hover:bg-emerald-600', 'text-dark');
+                highFiveBtn.classList.remove('bg-gray-500', 'text-whiteish');
+            }, 2000);
+        });
+    });
+  </script>
+</body>
+</html>
