@@ -7,13 +7,11 @@ Este é o repositório do meu site de portfólio pessoal, focado em meus projeto
 Você pode visitar o site ao vivo aqui:
 **[https://jeffolivera.github.io/chatbot-portfolio/](https://jeffolivera.github.io/chatbot-portfolio/)**
 
-*(Observação: Este link só funcionará depois que você ativar o GitHub Pages. [Veja como fazer isso](#como-colocar-no-ar-github-pages))*
 
 ## 📸 Visão Geral
 
-(ATUALIZE AQUI: Tire um print da tela principal do seu site e arraste o arquivo para esta seção no GitHub para gerar um link de imagem)
+<img width="1340" height="590" alt="image" src="https://github.com/user-attachments/assets/f3933b78-533d-4215-b264-8dc2ac412881" />
 
-![Imagem da homepage do portfólio](assets/images/seu-screenshot.png)
 
 ## 📖 Sobre o Projeto
 
